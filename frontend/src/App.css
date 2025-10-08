@@ -1,0 +1,298 @@
+/* General Body and App container styling */
+:root {
+  --primary-orange: #ff7043; /* Main action color */
+  --success-green: #4caf50;
+  --background-white: #ffffff;
+  --text-color-dark: #333;
+  --text-color-medium: #666;
+  --border-color-light: #ccc;
+  --shadow-medium: rgba(0, 0, 0, 0.2);
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--background-white);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: var(--text-color-dark);
+}
+
+/* Wrapper for positioning logo above the app card */
+.App-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+/* App Logo Styling */
+.app-logo-container {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+}
+
+.app-logo {
+  width: 80px;
+  height: auto;
+  margin-bottom: 5px;
+}
+
+/* Main App Card Styling */
+.App {
+  width: 100%;
+  max-width: 375px;
+  background-color: var(--background-white);
+  box-shadow: 0 8px 30px var(--shadow-medium);
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 550px;
+  position: relative;
+}
+
+/* Screen Containers */
+.otp-screen-container {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+/* Header with progress indicators */
+.progress-header {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #fcfcfc;
+}
+
+.step-indicator {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  border: 1px solid var(--border-color-light);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  color: #fff;
+  background-color: var(--primary-orange);
+  margin-right: 15px;
+  font-size: 14px;
+}
+
+.step-indicator.active {
+  background-color: var(--primary-orange);
+  color: #fff;
+  border-color: var(--primary-orange);
+}
+
+.step-indicator.done {
+  background-color: var(--success-green);
+  color: #fff;
+  border-color: var(--success-green);
+  font-size: 16px;
+}
+
+/* Content Area */
+.content-area {
+  flex-grow: 1;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+/* Toggle button style */
+.toggle-mode-text {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 14px;
+  color: var(--primary-orange);
+  font-weight: bold;
+  cursor: pointer;
+  padding: 5px 10px;
+  border: 1px solid var(--primary-orange);
+  border-radius: 20px;
+  transition: background-color 0.2s;
+  z-index: 5;
+}
+
+.toggle-mode-text:hover {
+  background-color: rgba(255, 112, 67, 0.1);
+}
+
+.screen-title {
+  font-size: 24px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  color: var(--text-color-dark);
+}
+
+.mobile-display {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--success-green);
+  margin-top: -10px;
+  margin-bottom: 30px;
+}
+
+.instruction-text {
+  font-size: 13px;
+  color: var(--text-color-medium);
+  line-height: 1.4;
+  margin-top: 50px;
+  padding: 0 10px;
+}
+
+/* Input Fields - Mobile/Email Entry */
+.mobile-input {
+  width: 100%;
+  padding: 12px 0;
+  border: none;
+  border-bottom: 2px solid var(--primary-orange);
+  font-size: 20px;
+  text-align: center;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+  font-weight: bold;
+}
+
+.mobile-input:focus {
+  border-color: var(--primary-orange);
+  outline: none;
+}
+
+/* Input Fields - OTP Boxes */
+.otp-input-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.otp-input-box {
+  width: 40px;
+  height: 50px;
+  font-size: 20px;
+  text-align: center;
+  border: 1px solid var(--border-color-light);
+  border-radius: 5px;
+  background-color: #f7f7f7;
+  font-weight: bold;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.otp-input-box:focus {
+  border-color: var(--primary-orange);
+  box-shadow: 0 0 0 1px var(--primary-orange);
+  outline: none;
+}
+
+/* Buttons and Footer */
+.footer-area {
+  padding: 20px;
+  border-top: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.action-button {
+  width: 100%;
+  padding: 15px 25px;
+  background-color: var(--primary-orange);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease, opacity 0.3s ease;
+  box-shadow: 0 4px 10px rgba(255, 112, 67, 0.4);
+}
+
+.action-button:hover:not(:disabled) {
+  background-color: #e64a19;
+}
+
+.action-button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.secondary-btn {
+  width: 100%;
+  background-color: transparent;
+  color: var(--text-color-medium);
+  border: none;
+  margin-top: 15px;
+  font-size: 16px;
+  box-shadow: none;
+}
+.secondary-btn:hover:not(:disabled) {
+  color: var(--text-color-dark);
+}
+
+/* Success Screen Styling */
+.verification-success-screen .content-area {
+  padding-top: 60px;
+}
+
+.success-title {
+  color: var(--success-green);
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.success-mobile {
+  font-size: 22px;
+  margin-top: 5px;
+  margin-bottom: 50px;
+}
+
+/* Status Messages */
+.status-message {
+  position: fixed;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  max-width: 350px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  text-align: center;
+  z-index: 10;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.status-message.error {
+  background-color: #fbebeb;
+  color: #c0392b;
+  border: 1px solid #c0392b;
+}
+
+.status-message.info {
+  background-color: #e8f5e9;
+  color: var(--success-green);
+  border: 1px solid var(--success-green);
+}
